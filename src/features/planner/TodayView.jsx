@@ -27,7 +27,7 @@ export function TodayView({ onGoalClick, onAddGoal }) {
   })
 
   const motivation =
-    pct === 100 ? '✓ Alhamdulillah, all done!' : pct > 50 ? 'Keep going brother 💪' : 'Bismillah, let\'s start'
+    pct === 100 ? '✓ All done for today!' : pct > 50 ? 'More than halfway there, keep going!' : 'Let\'s get started'
 
   return (
     <div>

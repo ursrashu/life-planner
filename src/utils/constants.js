@@ -1,5 +1,5 @@
 export const CATEGORIES = [
-  { id: 'deen', label: 'Deen', icon: '☽', color: '#C9A84C' },
+  { id: 'personal', label: 'Personal', icon: '◯', color: '#C9A84C' },
   { id: 'finance', label: 'Finance', icon: '◈', color: '#4CAF7D' },
   { id: 'career', label: 'Career', icon: '◆', color: '#5B8DEF' },
   { id: 'health', label: 'Health', icon: '◉', color: '#EF6B6B' },

@@ -49,7 +49,7 @@ describe('getTasksForDate', () => {
   it('enriches tasks with goal data and completion status', () => {
     const goals = [{
       id: 'g1', title: 'Test', rhythm: 'daily',
-      dailyAction: 'Do something', deadline: futureDate(5), category: 'deen', streakDates: [], milestones: [],
+      dailyAction: 'Do something', deadline: futureDate(5), category: 'personal', streakDates: [], milestones: [],
     }]
     const schedule = buildSchedule(goals)
     const completions = { [`g1_${todayKey}`]: true }

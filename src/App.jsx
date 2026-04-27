@@ -57,7 +57,6 @@ export default function App() {
         {/* Header */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 28 }}>
           <div>
-            <div style={{ fontSize: 10, letterSpacing: 4, color: '#C9A84C', marginBottom: 6 }}>بسم الله</div>
             <h1 style={{ margin: 0, fontSize: 28, fontWeight: 400, color: '#F0EBE0', letterSpacing: -0.3 }}>Life Planner</h1>
             <div style={{ fontSize: 12, color: '#444', marginTop: 5 }}>{formatFullDate(new Date())}</div>
           </div>

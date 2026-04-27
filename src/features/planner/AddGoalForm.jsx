@@ -23,7 +23,7 @@ export function AddGoalForm({ isOpen, onClose, goal }) {
   } = useForm({
     defaultValues: goal
       ? { title: goal.title, category: goal.category, deadline: goal.deadline, description: goal.description ?? '', rhythm: goal.rhythm, dailyAction: goal.dailyAction ?? '', weeklyAction: goal.weeklyAction ?? '', monthlyAction: goal.monthlyAction ?? '' }
-      : { title: '', category: 'deen', deadline: '', description: '', rhythm: 'daily', dailyAction: '', weeklyAction: '', monthlyAction: '' },
+      : { title: '', category: 'personal', deadline: '', description: '', rhythm: 'daily', dailyAction: '', weeklyAction: '', monthlyAction: '' },
   })
 
   const rhythm = watch('rhythm')
@@ -63,7 +63,7 @@ export function AddGoalForm({ isOpen, onClose, goal }) {
       <form onSubmit={handleSubmit(onSubmit)}>
         <Input
           label="Goal Title"
-          placeholder="e.g. Memorize Quran"
+          placeholder="e.g. Run a marathon"
           error={errors.title?.message}
           {...register('title', { required: 'Title is required' })}
         />
